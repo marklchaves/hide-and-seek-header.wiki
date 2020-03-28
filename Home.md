@@ -4,23 +4,25 @@
 
 ## Roadmap
 
-Here's what's on the to-do list as of 13 March 2020.
+Here's the original to-do list from 13 March 2020.
 
-<pre>Updated 16 March 2020</pre>
+<pre>Updated 28 March 2020</pre>
 
-1. Create an admin options page.
+1. Create an admin options page. UPDATE: Created page on 27 March 2020. 
 2. Make option settings for scroll down only, scroll up only, or both. 27 March 2020: back burner this one.
-3. Add option setting for disabling plugin on mobile devices. The current (hardcoded) default is 800px. This means the header will start "hiding" on scroll when the device is 800px wide or more.
-4. Add option settings for disabling animation (maybe offer different animations and slow/moderate/fast speed options in the future).
-5. After the above is done, submit the plugin to WordPress.org.
+3. Add option setting for disabling plugin on mobile devices. The current (hardcoded) default is 800px. This means the header will start "hiding" on scroll when the device is 800px wide or more. UPDATE: Added on 27 March 2020.
+4. Add option settings for disabling animation (maybe offer different animations and slow/moderate/fast speed options in the future). UPDATE: Added on 27 March 2020.
+5. After the above is done, submit the plugin to WordPress.org. UPDATE: Submitted on 28 March 2020.
 6. Add support for other themes.
-7. Instructions for dropping the code into a child theme's functions.php in case someone wants to bypass the plugin install.
+7. Instructions for dropping the code into a child theme's functions.php in case someone wants to bypass the plugin install. Done but deprecated for release 1.0.0.
 
 ---
 
 ## Hand Drop Instructions
 
 **DANGER ZONE**
+
+**Deprecated in v 1.0.0**
 
 Please do this only when absolutely necessary.
 
