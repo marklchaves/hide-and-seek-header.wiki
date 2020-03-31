@@ -6,7 +6,7 @@
 
 Here's the original to-do list from 13 March 2020.
 
-<pre>Updated 28 March 2020</pre>
+<pre>Updated 31 March 2020</pre>
 
 1. Create an admin options page. UPDATE: Created page on 27 March 2020. 
 2. Make option settings for scroll down only, scroll up only, or both. 27 March 2020: back burner this one.
@@ -15,6 +15,14 @@ Here's the original to-do list from 13 March 2020.
 5. After the above is done, submit the plugin to WordPress.org. UPDATE: Submitted on 28 March 2020.
 6. Add support for other themes.
 7. Instructions for dropping the code into a child theme's functions.php in case someone wants to bypass the plugin install. Done but deprecated for release 1.0.0.
+
+---
+
+## Plugin Approval Status
+
+**APPROVED**
+
+The plugin was submitted for review on 28 March. It was **approved** on 31 March. I'll be checking in the code to SVN and publishing everything in the WordPress plugins directly next! ;-)
 
 ---
 
