@@ -4,7 +4,7 @@
 
 ## Roadmap
 
-Here's the original to-do list from 13 March 2020.
+Here's the running wish list starting from 13 March 2020.
 
 <pre>Updated 31 March 2020</pre>
 
@@ -12,9 +12,10 @@ Here's the original to-do list from 13 March 2020.
 2. Make option settings for scroll down only, scroll up only, or both. 27 March 2020: back burner this one.
 3. Add option setting for disabling plugin on mobile devices. The current (hardcoded) default is 800px. This means the header will start "hiding" on scroll when the device is 800px wide or more. UPDATE: Added on 27 March 2020.
 4. Add option settings for disabling animation (maybe offer different animations and slow/moderate/fast speed options in the future). UPDATE: Added on 27 March 2020.
-5. After the above is done, submit the plugin to WordPress.org. UPDATE: Submitted on 28 March 2020.
+5. After the above is done, submit the plugin to WordPress.org. UPDATE: Submitted on 28 March 2020. **Approved and published on 31 March 2020.**
 6. Add support for other themes.
-7. Instructions for dropping the code into a child theme's functions.php in case someone wants to bypass the plugin install. Done but deprecated for release 1.0.0.
+7. Instructions for dropping the code into a child theme's functions.php in case someone wants to bypass the plugin install. Done but **deprecated** for release 1.0.0.
+8. Add **hook** for specifying a specific page (or array of pages) for _Landing Page_ mode.
 
 ---
 
@@ -22,7 +23,9 @@ Here's the original to-do list from 13 March 2020.
 
 **APPROVED**
 
-The plugin was submitted for review on 28 March. It was **approved** on 31 March. I'll be checking in the code to SVN and publishing everything in the WordPress plugins directly next! ;-)
+The plugin was submitted for review on 28 March. It was **approved** on 31 March. 
+
+All code and README all posted to the WordPress SVN repo. Hide and Seek Header v 1.0 now available for download. Please report issues here on the GitHub repo or on the plugin's official (forum)[https://wordpress.org/support/plugin/hide-and-seek-header/].
 
 ---
 
